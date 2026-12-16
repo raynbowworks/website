@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Take-Home Photo Gallery | Raynbow Works</title>
+<meta name="description" content="Our signature wedding photo gallery: every photo is printed on its own board and velcroed onto the backdrop, for a layered 3D look on the day and keepsakes the couple can take home.">
+<link rel="canonical" href="https://raynbowworks.com/take-home-gallery.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Take-Home Photo Gallery | Raynbow Works">
+<meta property="og:description" content="Every photo is its own board, velcroed onto the backdrop. Layered on the day, keepsakes after.">
+<meta property="og:url" content="https://raynbowworks.com/take-home-gallery.html">
+<meta property="og:image" content="https://raynbowworks.com/media/f3_venue1_t.jpg">
+<meta name="theme-color" content="#0E1117">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="apple-touch-icon" href="media/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1117}
+*{box-sizing:border-box}
+a{color:#6FB6EC}a:hover{color:#A9D4F5}
+html{scroll-behavior:smooth}
+.rw-silver{background:linear-gradient(180deg,#FFFFFF 0%,#E4E6EA 38%,#A4AAB3 56%,#D9DCE1 78%,#F4F5F7 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:0.14em}
+button:focus-visible,a:focus-visible{outline:2px solid #6FB6EC;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:3px}
+.h2{margin:0;font-family:Marcellus,serif;font-weight:400;font-size:42px;line-height:1.15}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:15px 24px;border-radius:8px;font-weight:700}
+.btn-y{background:#FFC93C;color:#0E1117}.btn-y:hover{color:#0E1117}
+.btn-o{border:1px solid #3A404C;color:#FFFFFF}.btn-o:hover{color:#FFFFFF;border-color:#6FB6EC}
+/* peel demo */
+.board{position:relative;background:#F4F3EF;border-radius:10px;padding:7% 8% 18%;box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 1px rgba(0,0,0,.04);display:grid;grid-template-columns:1fr 1fr;gap:5%;aspect-ratio:3/4.2}
+.tile{position:relative;border-radius:2px;overflow:visible}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;border-radius:2px;box-shadow:3px 5px 0 rgba(0,0,0,.10),6px 10px 18px rgba(0,0,0,.22)}
+.tile.t1{grid-column:1 / 3;aspect-ratio:4/3}
+.tile.t2,.tile.t3{aspect-ratio:2/3}
+.tile .ghost{position:absolute;inset:0;border:2px dashed rgba(14,17,23,.22);border-radius:2px;opacity:0;transition:opacity .4s}
+.dot{position:absolute;width:12%;aspect-ratio:1;border-radius:3px;background:repeating-linear-gradient(45deg,#d9d6cc 0 2px,#ece9e0 2px 4px);opacity:0}
+@keyframes peel{0%,18%{transform:none}38%,72%{transform:translate(18%,-14%) rotate(9deg) scale(1.06)}92%,100%{transform:none}}
+@keyframes peelShadow{0%,18%{box-shadow:3px 5px 0 rgba(0,0,0,.10),6px 10px 18px rgba(0,0,0,.22)}38%,72%{box-shadow:18px 30px 40px rgba(0,0,0,.45)}92%,100%{box-shadow:3px 5px 0 rgba(0,0,0,.10),6px 10px 18px rgba(0,0,0,.22)}}
+@keyframes show{0%,22%{opacity:0}38%,70%{opacity:1}88%,100%{opacity:0}}
+.tile.t3 img{animation:peel 6s ease-in-out infinite,peelShadow 6s ease-in-out infinite;transform-origin:30% 80%}
+.tile.t3 .ghost,.tile.t3 .dot{animation:show 6s ease-in-out infinite}
+.peel-label{position:absolute;right:-6%;top:44%;background:#FFC93C;color:#0E1117;font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.35);animation:show 6s ease-in-out infinite;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.tile.t3 img,.tile.t3 .ghost,.tile.t3 .dot,.peel-label{animation:none}.peel-label{opacity:1}}
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#151922;border:1px solid #232833;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.mini{background:#F4F3EF;border-radius:8px;aspect-ratio:16/9;position:relative;overflow:hidden}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{background:#151922;border:1px solid #232833;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.step b.n{font-family:Marcellus,serif;font-weight:400;font-size:30px;color:#FFC93C;line-height:1}
+.tg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:900px){.tg-grid{grid-template-columns:repeat(2,1fr)}}
+.tg-g{display:block;border-radius:12px;overflow:hidden;background:#151922}
+.tg-g img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .5s ease}
+.tg-g:hover img{transform:scale(1.04)}
+@media (max-width:640px){h1{font-size:40px!important}.h2{font-size:32px}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #E6E8EC; background: #0E1117; line-height: 1.6">
+
+<header style="background: #EEEEEF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="./" aria-label="Raynbow Works home" style="display: flex"><img src="media/logo.png" alt="Raynbow Works" style="height: 56px; width: auto; display: block"></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 600">
+<span id="rw-status" style="display: inline-flex"></span>
+<a href="./#work" style="color: #1A1D24; text-decoration: none">Our work</a>
+<a href="./#services" style="color: #1A1D24; text-decoration: none">Services</a>
+<a href="./#faq" style="color: #1A1D24; text-decoration: none">FAQ</a>
+<a href="https://order.raynbowworks.com" target="_blank" rel="noopener" style="color: #1A1D24; text-decoration: none">Place an order</a>
+<a href="./#contact" style="text-decoration: none; background: #0E1117; color: #FFFFFF; padding: 12px 20px; border-radius: 8px">Contact us</a>
+</nav>
+</div>
+</header>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); height: 4px">
+<div style="background: #E63946"></div><div style="background: #FFC93C"></div><div style="background: #1F6FC0"></div>
+</div>
+
+<!-- HERO -->
+<section style="padding: 72px 24px 88px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<a href="./#take-home" style="font-size: 14px; font-weight: 600; text-decoration: none; color: #A7AEBB">← Back to home</a>
+<p class="eyebrow" style="color: #FFC93C">★ OUR SIGNATURE · TAKE-HOME PHOTO GALLERY</p>
+<h1 class="rw-silver" style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 58px; line-height: 1.12">Photos that step off the board, and go home with the couple.</h1>
+<p style="margin: 0; font-size: 19px; color: #C3C8D1; max-width: 540px">Most photo galleries are one big print. Ours is built photo by photo. Here's why, and how.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn btn-y" href="#how">See how it's built <span aria-hidden="true">↓</span></a>
+<a class="btn btn-o" href="https://wa.me/6593689306?text=Hi%20Raynbow%20Works%2C%20I%27d%20like%20to%20plan%20a%20take-home%20photo%20gallery" target="_blank" rel="noopener">Plan one on WhatsApp</a>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; max-width: 460px; margin: 0 auto; padding: 0 8% 0 0">
+<div class="board" role="img" aria-label="Animation: one photo board peels off the backdrop">
+<div class="tile t1"><img src="media/tg_p1.jpg" alt=""></div>
+<div class="tile t2"><img src="media/tg_p2.jpg" alt=""></div>
+<div class="tile t3"><span class="ghost"></span><span class="dot" style="left:8%;top:8%"></span><span class="dot" style="right:8%;top:8%"></span><span class="dot" style="left:8%;bottom:8%"></span><span class="dot" style="right:8%;bottom:8%"></span><img src="media/tg_p3.jpg" alt=""><span class="peel-label">Peel off &amp; keep</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- COMPARE -->
+<section style="background: #151922; border-top: 1px solid #232833; border-bottom: 1px solid #232833; padding: 88px 24px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 34px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="eyebrow" style="color: #6FB6EC">THE DIFFERENCE</p>
+<h2 class="h2 rw-silver">One flat print, or photo by photo.</h2>
+</div>
+<div class="cmp">
+<div class="card" style="background: #0E1117">
+<div class="mini" aria-hidden="true"><div style="position:absolute;inset:12% 10%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3%;background:#cfcac0"><div style="background:#b9b2a6"></div><div style="background:#a9a296"></div><div style="background:#c2bbaf"></div></div></div>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #8A92A0">THE USUAL WAY</p>
+<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">All photos on one big print</h3>
+<p style="margin: 0; color: #A7AEBB">Looks flat from every angle, and after the event it's one big board with nothing to keep.</p>
+</div>
+<div class="card" style="border-color: #3A404C; box-shadow: 0 0 0 1px rgba(255,201,60,.25)">
+<div class="mini" aria-hidden="true"><div style="position:absolute;inset:12% 10%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:6%"><div style="background:url(media/tg_p1.jpg) center/cover;box-shadow:3px 5px 0 rgba(0,0,0,.12),6px 10px 16px rgba(0,0,0,.25)"></div><div style="background:url(media/tg_p2.jpg) center/cover;box-shadow:3px 5px 0 rgba(0,0,0,.12),6px 10px 16px rgba(0,0,0,.25)"></div><div style="background:url(media/tg_p3.jpg) center/cover;box-shadow:3px 5px 0 rgba(0,0,0,.12),6px 10px 16px rgba(0,0,0,.25)"></div></div></div>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #FFC93C">THE RAYNBOW WAY</p>
+<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Every photo is its own board</h3>
+<p style="margin: 0; color: #C3C8D1">Each photo is velcroed onto a clean backboard. The edges catch light and cast small shadows, so the gallery looks layered and intentional, and every photo can come off as a keepsake.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HOW IT'S BUILT -->
+<section id="how" style="padding: 88px 24px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 34px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="eyebrow" style="color: #6FB6EC">HOW IT'S BUILT</p>
+<h2 class="h2 rw-silver">Three layers, made in our workshop.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 360px; min-width: 0">
+<svg viewBox="0 0 520 300" role="img" aria-label="Side view: blank backboard, velcro pads, then the photo board on top" style="width: 100%; height: auto; display: block">
+<defs><linearGradient id="ph" x1="0" x2="1"><stop offset="0" stop-color="#E63946"/><stop offset=".5" stop-color="#FFC93C"/><stop offset="1" stop-color="#1F6FC0"/></linearGradient></defs>
+<rect x="60" y="30" width="34" height="240" rx="3" fill="#F4F3EF"/>
+<rect x="94" y="78" width="12" height="22" rx="2" fill="#C9C4B8"/><rect x="94" y="200" width="12" height="22" rx="2" fill="#C9C4B8"/>
+<rect x="106" y="62" width="18" height="176" rx="2" fill="#FFFFFF"/><rect x="124" y="62" width="4" height="176" fill="url(#ph)"/>
+<line x1="77" y1="282" x2="77" y2="294" stroke="#8A92A0"/><text x="77" y="20" fill="#A7AEBB" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">backboard</text>
+<path d="M100 89 L 230 120" stroke="#6FB6EC" stroke-width="1.2" fill="none"/><circle cx="100" cy="89" r="3" fill="#6FB6EC"/>
+<text x="238" y="114" fill="#FFFFFF" font-size="15" font-weight="700" font-family="Inter,sans-serif">Velcro pads</text>
+<text x="238" y="133" fill="#A7AEBB" font-size="13" font-family="Inter,sans-serif">hold each photo firmly, release cleanly</text>
+<path d="M126 170 L 230 190" stroke="#FFC93C" stroke-width="1.2" fill="none"/><circle cx="126" cy="170" r="3" fill="#FFC93C"/>
+<text x="238" y="186" fill="#FFFFFF" font-size="15" font-weight="700" font-family="Inter,sans-serif">Photo board</text>
+<text x="238" y="205" fill="#A7AEBB" font-size="13" font-family="Inter,sans-serif">sits raised, so it casts a soft shadow</text>
+<path d="M80 250 L 230 258" stroke="#8A92A0" stroke-width="1.2" fill="none"/><circle cx="80" cy="250" r="3" fill="#8A92A0"/>
+<text x="238" y="254" fill="#FFFFFF" font-size="15" font-weight="700" font-family="Inter,sans-serif">Blank backboard</text>
+<text x="238" y="273" fill="#A7AEBB" font-size="13" font-family="Inter,sans-serif">a clean base that frames every photo</text>
+</svg>
+</div>
+<figure style="flex: 1 1 320px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="media/tg_detail.jpg" alt="Close-up of a photo board sitting raised on the backboard" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; display: block">
+<figcaption style="font-size: 14px; color: #A7AEBB">Up close: each photo sits on its own raised board.</figcaption>
+</figure>
+</div>
+<div class="steps">
+<div class="step"><b class="n">01</b><b style="color:#FFFFFF">Print each photo</b><span style="color:#A7AEBB;font-size:15px">Every photo printed on its own board, in 8-colour Roland print.</span></div>
+<div class="step"><b class="n">02</b><b style="color:#FFFFFF">Cut clean</b><span style="color:#A7AEBB;font-size:15px">Each board precision-cut to its final size.</span></div>
+<div class="step"><b class="n">03</b><b style="color:#FFFFFF">Velcro &amp; mount</b><span style="color:#A7AEBB;font-size:15px">Velcro on the back, mounted onto the blank backboard in your layout.</span></div>
+<div class="step"><b class="n">04</b><b style="color:#FFFFFF">Peel off &amp; take home</b><span style="color:#A7AEBB;font-size:15px">After the event, the couple can take their photos home.</span></div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section style="background: #151922; padding: 88px 24px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p class="eyebrow" style="color: #6FB6EC">ON THE DAY</p>
+<h2 class="h2 rw-silver">Galleries we've built.</h2>
+</div>
+<div class="tg-grid"><a href="full/f3_venue1.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f3_venue1_t.jpg" alt="Gallery boards at the venue" loading="lazy"></a><a href="full/m_5551.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/m_5551_t.jpg" alt="A single gallery board, photo by photo" loading="lazy"></a><a href="full/f3_ws2.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f3_ws2_t.jpg" alt="Three gallery boards ready in the workshop" loading="lazy"></a><a href="full/f13_5986.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f13_5986_t.jpg" alt="A row of photo panels at a wedding" loading="lazy"></a><a href="full/f13_ws.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f13_ws_t.jpg" alt="Photo panels before delivery" loading="lazy"></a><a href="media/f3_venue2_t.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f3_venue2_t.jpg" alt="Gallery boards with the welcome sign" loading="lazy"></a><a href="full/m_0278.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/m_0278_t.jpg" alt="Photo displays at a reception" loading="lazy"></a><a href="full/f3_ws1.jpg" target="_blank" rel="noopener" class="tg-g"><img src="media/f3_ws1_t.jpg" alt="Welcome and photo boards in the workshop" loading="lazy"></a></div>
+</div>
+</section>
+
+<!-- CTA -->
+<section style="padding: 96px 24px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
+<p class="eyebrow" style="color: #FFC93C">FOR DECORATORS &amp; PLANNERS</p>
+<h2 class="h2 rw-silver">Add a take-home gallery to your next wedding.</h2>
+<p style="margin: 0; color: #C3C8D1; font-size: 18px; max-width: 620px">Send us the photos and your layout. We print, cut and mount every board, and deliver it ready for the event.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn btn-y" href="https://wa.me/6593689306?text=Hi%20Raynbow%20Works%2C%20I%27d%20like%20to%20plan%20a%20take-home%20photo%20gallery" target="_blank" rel="noopener">WhatsApp SG · +65 9368 9306</a>
+<a class="btn btn-o" href="https://wa.me/601130168178?text=Hi%20Raynbow%20Works%2C%20I%27d%20like%20to%20plan%20a%20take-home%20photo%20gallery" target="_blank" rel="noopener">WhatsApp MY · +60 11-3016 8178</a>
+<a class="btn btn-o" href="https://order.raynbowworks.com" target="_blank" rel="noopener">Place an order →</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #090B0F">
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); height: 3px">
+<div style="background: #E63946"></div><div style="background: #FFC93C"></div><div style="background: #1F6FC0"></div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 26px 24px; font-size: 14px; color: #A7AEBB; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px"><span>© 2026 Raynbow Works</span><a href="./" style="color: #A7AEBB">raynbowworks.com</a></div>
+</footer>
+</div>
+
+<div style="position: fixed; right: 20px; bottom: 20px; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: 10px">
+<div id="wa-menu" hidden style="background: #151922; border: 1px solid #2A303B; border-radius: 14px; padding: 8px; flex-direction: column; min-width: 220px; box-shadow: 0 12px 32px rgba(0,0,0,0.45)">
+<a href="https://wa.me/6593689306?text=Hi%20Raynbow%20Works%2C%20I%20would%20like%20a%20quote" target="_blank" rel="noopener" style="text-decoration: none; color: #FFFFFF; padding: 12px 14px; border-radius: 10px; display: flex; flex-direction: column"><span style="font-size: 12px; letter-spacing: 1.5px; color: #A7AEBB; font-weight: 600">SG ORDERS</span><span style="font-weight: 600">+65 9368 9306</span></a>
+<a href="https://wa.me/601130168178?text=Hi%20Raynbow%20Works%2C%20I%20would%20like%20a%20quote" target="_blank" rel="noopener" style="text-decoration: none; color: #FFFFFF; padding: 12px 14px; border-radius: 10px; display: flex; flex-direction: column"><span style="font-size: 12px; letter-spacing: 1.5px; color: #A7AEBB; font-weight: 600">MY ORDERS</span><span style="font-weight: 600">+60 11-3016 8178</span></a>
+</div>
+<button type="button" id="wa-btn" aria-label="Chat with us on WhatsApp" aria-expanded="false" style="width: 60px; height: 60px; border-radius: 50%; border: 0; background: #25D366; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,0.4)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 1.6 1.9 3.7 4 4.5l1.1-1.1 1.7.7"/></svg></button>
+</div>
+
+<script>
+(function(){var b=document.getElementById('wa-btn'),m=document.getElementById('wa-menu');if(!b)return;b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;m.style.display=o?'flex':'none';b.setAttribute('aria-expanded',String(o));});})();
+</script>
+<script src="notices.js" defer></script>
+</body>
+</html>

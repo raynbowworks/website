@@ -32,6 +32,11 @@ html{scroll-behavior:smooth}
 @media (max-width:640px){h1{font-size:44px!important} h2{font-size:32px!important}}
 #viewer{position:fixed;inset:0;z-index:50;background:rgba(8,10,14,.97);overflow-y:auto;display:none}
 #viewer.open{display:block}
+@keyframes rwFloat{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(-2.5deg) translateY(-10px)}}
+.rw-th-pop{animation:rwFloat 5s ease-in-out infinite}
+.rw-th-cta{display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:#FFC93C;color:#0E1117;padding:15px 24px;border-radius:8px;font-weight:700;transition:transform .2s ease,box-shadow .2s ease}
+.rw-th-cta:hover{color:#0E1117;transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,201,60,.25)}
+@media (prefers-reduced-motion:reduce){.rw-th-pop{animation:none;transform:rotate(-4deg)}}
 </style>
 </head>
 <body>
@@ -41,6 +46,7 @@ html{scroll-behavior:smooth}
 <div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" aria-label="Raynbow Works home" style="display: flex"><img src="media/logo.png" alt="Raynbow Works" style="height: 56px; width: auto; display: block"></a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 600">
+<span id="rw-status" style="display: inline-flex"></span>
 <a href="#work" style="color: #1A1D24; text-decoration: none">Our work</a>
 <a href="#services" style="color: #1A1D24; text-decoration: none">Services</a>
 <a href="#faq" style="color: #1A1D24; text-decoration: none">FAQ</a>
@@ -80,6 +86,29 @@ html{scroll-behavior:smooth}
 <span style="border: 1px solid #3A404C; border-radius: 999px; padding: 6px 14px; font-size: 14px">Corporate event agencies</span>
 <span style="border: 1px solid #3A404C; border-radius: 999px; padding: 6px 14px; font-size: 14px">Exhibition contractors</span>
 <span style="border: 1px solid #3A404C; border-radius: 999px; padding: 6px 14px; font-size: 14px">Floral companies</span>
+</div>
+</section>
+
+<!-- SIGNATURE: TAKE-HOME PHOTO GALLERY -->
+<section id="take-home" style="padding: 96px 24px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #FFC93C">★ OUR SIGNATURE</p>
+<h2 class="rw-silver" style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 46px; line-height: 1.15">A photo gallery the couple can take home.</h2>
+<p style="margin: 0; font-size: 18px; color: #C3C8D1; max-width: 520px">Every photo is its own board, velcroed onto the backdrop. It stands out in 3D on the day, and after the event the couple can take their favourite photos home.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0">
+<div style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #151922; border: 1px solid #2A303B; display: flex; align-items: center; justify-content: center; color: #6FB6EC; font-weight: 700">3D</span><div><b style="color: #FFFFFF">Layered, not flat</b><br><span style="color: #A7AEBB; font-size: 15px">Each photo sits proud of the board, so the gallery looks curated and intentional.</span></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #151922; border: 1px solid #2A303B; display: flex; align-items: center; justify-content: center; color: #FFC93C; font-size: 18px">♥</span><div><b style="color: #FFFFFF">Keepsakes after the event</b><br><span style="color: #A7AEBB; font-size: 15px">The photos come off the backdrop, ready to take home.</span></div></div>
+</div>
+<a href="take-home-gallery.html" class="rw-th-cta" style="align-self: flex-start">See how it's made <span aria-hidden="true">→</span></a>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; padding: 0 0 48px 32px">
+<img src="media/f3_venue1_t.jpg" alt="Photo gallery boards at a wedding venue" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; display: block; box-shadow: 0 30px 60px rgba(0,0,0,0.45)">
+<figure class="rw-th-pop" style="position: absolute; left: 0; bottom: 0; width: 46%; margin: 0; background: #FFFFFF; padding: 8px 8px 10px; border-radius: 10px; box-shadow: 0 24px 50px rgba(0,0,0,0.55)">
+<img src="media/tg_detail.jpg" alt="Close-up: each photo board sits raised on the backdrop" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 70% 30%; border-radius: 6px; display: block">
+<figcaption style="color: #0E1117; font-size: 13px; font-weight: 700; padding: 8px 4px 0">Raised boards · take-home ready</figcaption>
+</figure>
+</div>
 </div>
 </section>
 
@@ -211,7 +240,7 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 28px; padding-top: 8px; font-size: 15px; color: #C3C8D1">
-<span>✓ Direct factory pricing</span><span>✓ In-house print &amp; cut</span><span>✓ 8-colour Roland printing</span><span>✓ Custom sizes &amp; shapes</span><span>✓ Ready for volume</span><span>✓ Installation available</span>
+<span>✓ Direct factory pricing</span><span>✓ In-house print &amp; cut</span><span>✓ 8-colour Roland printing</span><span>✓ Take-home photo galleries</span><span>✓ Custom sizes &amp; shapes</span><span>✓ Ready for volume</span><span>✓ Installation available</span>
 </div>
 </div>
 </section>
@@ -360,5 +389,6 @@ const RW = {"projects": [{"t": "Marble Dance Floor", "tag": "Printed flooring", 
   document.addEventListener('keydown',e=>{if(!V.classList.contains('open'))return; if(e.key==='Escape')close(); if(e.key==='ArrowRight')show(cur+1); if(e.key==='ArrowLeft')show(cur-1);});
 })();
 </script>
+<script src="notices.js" defer></script>
 </body>
 </html>
