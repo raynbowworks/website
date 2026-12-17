@@ -16,7 +16,8 @@
 <link rel="apple-touch-icon" href="media/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"></noscript>
 <style>
 body{margin:0;background:#0E1117}
 *{box-sizing:border-box}
@@ -66,7 +67,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6FB6EC;outline-offset:3p
 <div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="./" aria-label="Raynbow Works home" style="display: flex"><img decoding="async" src="media/logo.jpg" width="211" height="56" alt="Raynbow Works" style="height: 56px; width: auto; display: block"></a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 600">
-<span id="rw-status" style="display: inline-flex"></span>
+<span id="rw-status" style="display: inline-flex; min-width: 250px; min-height: 33px; justify-content: flex-end"></span>
 <a href="./#work" style="color: #1A1D24; text-decoration: none">Our work</a>
 <a href="./#services" style="color: #1A1D24; text-decoration: none">Services</a>
 <a href="./#faq" style="color: #1A1D24; text-decoration: none">FAQ</a>
