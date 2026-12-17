@@ -24,12 +24,36 @@
    ===================================================================== */
 window.RW_NOTICES = {
   closures: [
-    // { from: "2027-02-05", to: "2027-02-09", label: "Lunar New Year" }
+    { from: "2027-02-05", to: "2027-02-25", label: "CNY & vacation" }
   ],
   notices: [
-    // { id: "cny-2027-cutoff", from: "2027-01-02", to: "2027-01-22",
-    //   tag: "CNY 2027 · ORDER CUT-OFF", title: "Confirm by 22 Jan for delivery before CNY",
-    //   countdown: "2027-01-22T18:00", cta: { label: "Book your slot on WhatsApp", wa: "sg" } }
+    // CNY 2027 - shows from 4 Jan, counts down to the order cut-off
+    { id: "cny-2027-cutoff", from: "2027-01-04", to: "2027-01-25",
+      tag: "CNY 2027 · ORDER CUT-OFF",
+      title: "Confirm by Mon 25 Jan for delivery before CNY",
+      text: "Last delivery before CNY is Thu 4 Feb. Final artwork by Mon 1 Feb.",
+      countdown: "2027-01-25T18:00",
+      cta: { label: "Book your slot on WhatsApp", wa: "sg" } },
+
+    // After the cut-off, until the last delivery
+    { id: "cny-2027-last", from: "2027-01-26", to: "2027-02-04",
+      tag: "CNY 2027 · LAST DELIVERY THU 4 FEB",
+      title: "Pre-CNY cut-off has passed. New orders go out Thu 4 Mar.",
+      text: "We're away 5–25 Feb. Orders are still welcome anytime.",
+      cta: { label: "Place an order", url: "https://order.raynbowworks.com" } },
+
+    // While away
+    { id: "cny-2027-away", from: "2027-02-05", to: "2027-02-25",
+      tag: "AWAY FOR CNY · 5–25 FEB",
+      title: "We're away, but still taking orders",
+      text: "Orders sent now go out on our next delivery, Thu 4 Mar.",
+      cta: { label: "Place an order", url: "https://order.raynbowworks.com" } },
+
+    // Back from the break
+    { id: "cny-2027-back", from: "2027-02-26", to: "2027-03-04",
+      tag: "WE'RE BACK",
+      title: "Back from CNY. Next delivery: Thu 4 Mar.",
+      cta: { label: "Book your slot on WhatsApp", wa: "sg" } }
   ]
 };
 
